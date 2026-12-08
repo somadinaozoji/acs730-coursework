@@ -1,0 +1,14 @@
+● acs730-web.service - ACS730 Lab 2 demo web application
+     Loaded: loaded (/etc/systemd/system/acs730-web.service; enabled; preset: disabled)
+     Active: active (running) since Tue 2026-12-08 23:30:35 UTC; 11min ago
+   Main PID: 1874 (python3)
+      Tasks: 1 (limit: 1060)
+     Memory: 9.8M
+        CPU: 194ms
+     CGroup: /system.slice/acs730-web.service
+             └─1874 /usr/bin/python3 -m http.server 80 --directory /opt/acs730-web
+
+Dec 08 23:30:35 ip-172-31-83-193.ec2.internal systemd[1]: Starting acs730-web.service - ACS730 Lab 2 demo web application...
+Dec 08 23:30:35 ip-172-31-83-193.ec2.internal systemd[1]: Started acs730-web.service - ACS730 Lab 2 demo web application.
+Dec 08 23:34:59 ip-172-31-83-193.ec2.internal python3[1874]: 99.209.173.182 - - [08/Dec/2026 23:34:59] "GET /?utm_source=chatgpt.com HTTP/1.1" 304 -
+Dec 08 23:39:45 ip-172-31-83-193.ec2.internal python3[1874]: 127.0.0.1 - - [08/Dec/2026 23:39:45] "HEAD / HTTP/1.1" 200 -
