@@ -1,0 +1,18 @@
+HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.9.25
+Date: Tue, 08 Dec 2026 23:42:34 GMT
+Content-type: text/html
+Content-Length: 247
+Last-Modified: Tue, 08 Dec 2026 23:14:27 GMT
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ACS730 Lab 2</title>
+</head>
+<body>
+    <h1>ACS730 Lab 2 Web Application</h1>
+    <p>Successfully deployed on Amazon Linux 2023.</p>
+    <p>Running as a dedicated Linux service account.</p>
+</body>
+</html>
