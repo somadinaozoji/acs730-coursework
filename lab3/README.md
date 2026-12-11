@@ -1,5 +1,1 @@
-# Lab 3
-
-Instructions for this section will be provided in class and on Blackboard when we reach it.
-
-Put your work for Lab 3 in this folder.
+A real AWS account should use OIDC federation so GitHub Actions can obtain short-lived AWS credentials without storing long-lived access keys in GitHub Secrets. This course uses session-scoped AWS Academy credentials stored as GitHub Secrets because AWS Academy restricts the IAM permissions required for OIDC, and their expiration at the end of the lab session limits potential damage if they are exposed.
