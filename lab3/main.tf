@@ -33,6 +33,6 @@ resource "aws_sqs_queue" "lab3_demo" {
     Name        = "acs730-lab3-demo"
     Environment = "lab3"
     ManagedBy   = "Terraform"
-    Purpose     = "Initial Lab 3 deployment"
+    Purpose     = "Updated automatically by GitHub Actions"
   }
 }
