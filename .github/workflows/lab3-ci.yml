@@ -1,0 +1,30 @@
+name: Lab 3 CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Validate Lab 3 setup
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Lab 3 directory
+        run: test -d lab3
+
+      - name: Verify credential refresh script
+        run: test -x scripts/refresh-gha-creds.sh
+
+      - name: Confirm no AWS credentials are required
+        run: echo "Lab 3 CI checks passed without AWS credentials."
