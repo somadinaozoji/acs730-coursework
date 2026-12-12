@@ -4,3 +4,8 @@
 .terraform/
 .env
 credentials
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
