@@ -1,0 +1,27 @@
+name: Lab 4 Reusable Python Tests
+
+on:
+  workflow_call:
+    inputs:
+      python-version:
+        description: Python version to test
+        required: true
+        type: string
+
+jobs:
+  test:
+    name: Test Python ${{ inputs.python-version }}
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python and dependencies
+        uses: ./.github/actions/setup-python
+        with:
+          python-version: ${{ inputs.python-version }}
+
+      - name: Run tests
+        working-directory: lab4
+        run: python -m pytest -v
